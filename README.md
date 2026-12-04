@@ -1,0 +1,2 @@
+This project focuses on analyzing Ola ride booking data along with weather-related factors such as temperature, humidity, and weather conditions.The objective is to explore how different weather conditions may influence ride bookings 
+and identify patterns in ride demand.Microsoft Excel was used for data cleaning and preparation, while Power BI was used to create an interactive dashboard and visualize key insights.
